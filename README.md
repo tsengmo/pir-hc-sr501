@@ -7,3 +7,4 @@ HC-SR501 PIR 人體感測系列程式：
 - `HC-SR501_TFT-1`：TFT 顯示版（ST7735，PIR + 蜂鳴器 + 顯示）
 
 Wi-Fi 名稱與密碼已改為 `YOUR_WIFI_SSID` / `YOUR_WIFI_PASSWORD` 預留位置，燒錄前請自行填入。
+
